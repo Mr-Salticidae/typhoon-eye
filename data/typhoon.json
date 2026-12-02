@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02 23:00",
+  "updatedAt": "2026-12-02 23:30",
   "source": "中央气象台 / 浙江台风路径系统 / 日本气象厅（JMA）多源交叉校验",
   "sourceUrl": "http://typhoon.nmc.cn/web.html",
   "sources": [
@@ -31,10 +31,38 @@
     "label": "中央气象台预警发布平台",
     "url": "http://www.nmc.cn/publish/alarm.html",
     "partial": null,
-    "total": 0,
-    "counts": {},
-    "peak": null,
-    "provinces": []
+    "total": 1,
+    "counts": {
+      "暴雨": 1
+    },
+    "peak": {
+      "province": "新疆",
+      "kind": "暴雨",
+      "level": "yellow",
+      "title": "新疆维吾尔自治区伊犁哈萨克自治州霍城县气象台发布暴雨黄色预警信号",
+      "url": "http://www.nmc.cn/publish/alarm/65402341600000_20261202231816.html",
+      "issuedAt": "2026/12/02 23:18"
+    },
+    "provinces": [
+      {
+        "province": "新疆",
+        "maxLevel": "yellow",
+        "floodLevel": "yellow",
+        "kinds": {
+          "暴雨": "yellow"
+        },
+        "count": 1,
+        "top": {
+          "kind": "暴雨",
+          "level": "yellow",
+          "title": "新疆维吾尔自治区伊犁哈萨克自治州霍城县气象台发布暴雨黄色预警信号",
+          "url": "http://www.nmc.cn/publish/alarm/65402341600000_20261202231816.html",
+          "issuedAt": "2026/12/02 23:18"
+        },
+        "lat": 41.1,
+        "lng": 85.3
+      }
+    ]
   },
   "recentlyEnded": []
 }
