@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 03:30",
+  "updatedAt": "2026-12-05 04:01",
   "source": "中央气象台 / 浙江台风路径系统 / 日本气象厅（JMA）多源交叉校验",
   "sourceUrl": "http://typhoon.nmc.cn/web.html",
   "sources": [
@@ -31,36 +31,54 @@
     "label": "中央气象台预警发布平台",
     "url": "http://www.nmc.cn/publish/alarm.html",
     "partial": null,
-    "total": 5,
+    "total": 6,
     "counts": {
-      "暴雨": 5
+      "暴雨": 6
     },
     "peak": {
       "province": "安徽",
       "kind": "暴雨",
-      "level": "blue",
-      "title": "安徽省阜阳市太和县气象台发布暴雨蓝色预警信号",
-      "url": "http://www.nmc.cn/publish/alarm/34122241600000_20261205030814.html",
-      "issuedAt": "2026/12/05 03:08"
+      "level": "yellow",
+      "title": "安徽省宿州市萧县气象台发布暴雨黄色预警信号",
+      "url": "http://www.nmc.cn/publish/alarm/34132241600000_20261205035230.html",
+      "issuedAt": "2026/12/05 03:52"
     },
     "provinces": [
       {
         "province": "安徽",
-        "maxLevel": "blue",
-        "floodLevel": "blue",
+        "maxLevel": "yellow",
+        "floodLevel": "yellow",
         "kinds": {
-          "暴雨": "blue"
+          "暴雨": "yellow"
         },
         "count": 5,
         "top": {
           "kind": "暴雨",
-          "level": "blue",
-          "title": "安徽省阜阳市太和县气象台发布暴雨蓝色预警信号",
-          "url": "http://www.nmc.cn/publish/alarm/34122241600000_20261205030814.html",
-          "issuedAt": "2026/12/05 03:08"
+          "level": "yellow",
+          "title": "安徽省宿州市萧县气象台发布暴雨黄色预警信号",
+          "url": "http://www.nmc.cn/publish/alarm/34132241600000_20261205035230.html",
+          "issuedAt": "2026/12/05 03:52"
         },
         "lat": 31.9,
         "lng": 117.2
+      },
+      {
+        "province": "山东",
+        "maxLevel": "yellow",
+        "floodLevel": "yellow",
+        "kinds": {
+          "暴雨": "yellow"
+        },
+        "count": 1,
+        "top": {
+          "kind": "暴雨",
+          "level": "yellow",
+          "title": "山东省枣庄市台儿庄区气象台发布暴雨黄色预警信号",
+          "url": "http://www.nmc.cn/publish/alarm/37040541600000_20261205034952.html",
+          "issuedAt": "2026/12/05 03:46"
+        },
+        "lat": 36.4,
+        "lng": 118.2
       }
     ]
   },
