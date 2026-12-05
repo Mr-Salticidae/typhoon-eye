@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 03:15",
+  "updatedAt": "2026-12-06 03:45",
   "source": "中央气象台 / 浙江台风路径系统 / 日本气象厅（JMA）多源交叉校验",
   "sourceUrl": "http://typhoon.nmc.cn/web.html",
   "sources": [
@@ -31,19 +31,37 @@
     "label": "中央气象台预警发布平台",
     "url": "http://www.nmc.cn/publish/alarm.html",
     "partial": null,
-    "total": 12,
+    "total": 14,
     "counts": {
-      "暴雨": 12
+      "暴雨": 14
     },
     "peak": {
-      "province": "湖北",
+      "province": "安徽",
       "kind": "暴雨",
       "level": "orange",
-      "title": "湖北省黄冈市麻城市气象台发布暴雨橙色预警信号",
-      "url": "http://www.nmc.cn/publish/alarm/42118141600000_20261206003731.html",
-      "issuedAt": "2026/12/06 00:37"
+      "title": "安徽省六安市金寨县气象台发布暴雨橙色预警信号",
+      "url": "http://www.nmc.cn/publish/alarm/34152441600000_20261206020906.html",
+      "issuedAt": "2026/12/06 02:09"
     },
     "provinces": [
+      {
+        "province": "安徽",
+        "maxLevel": "orange",
+        "floodLevel": "orange",
+        "kinds": {
+          "暴雨": "orange"
+        },
+        "count": 5,
+        "top": {
+          "kind": "暴雨",
+          "level": "orange",
+          "title": "安徽省六安市金寨县气象台发布暴雨橙色预警信号",
+          "url": "http://www.nmc.cn/publish/alarm/34152441600000_20261206020906.html",
+          "issuedAt": "2026/12/06 02:09"
+        },
+        "lat": 31.9,
+        "lng": 117.2
+      },
       {
         "province": "湖北",
         "maxLevel": "orange",
@@ -61,24 +79,6 @@
         },
         "lat": 31,
         "lng": 112.3
-      },
-      {
-        "province": "安徽",
-        "maxLevel": "orange",
-        "floodLevel": "orange",
-        "kinds": {
-          "暴雨": "orange"
-        },
-        "count": 3,
-        "top": {
-          "kind": "暴雨",
-          "level": "orange",
-          "title": "安徽省六安市金寨县气象台发布暴雨橙色预警信号",
-          "url": "http://www.nmc.cn/publish/alarm/34152441600000_20261206020906.html",
-          "issuedAt": "2026/12/06 02:09"
-        },
-        "lat": 31.9,
-        "lng": 117.2
       },
       {
         "province": "江苏",
