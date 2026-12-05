@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 14:45",
+  "updatedAt": "2026-12-05 15:15",
   "source": "中央气象台 / 浙江台风路径系统 / 日本气象厅（JMA）多源交叉校验",
   "sourceUrl": "http://typhoon.nmc.cn/web.html",
   "sources": [
@@ -31,19 +31,37 @@
     "label": "中央气象台预警发布平台",
     "url": "http://www.nmc.cn/publish/alarm.html",
     "partial": null,
-    "total": 9,
+    "total": 12,
     "counts": {
-      "暴雨": 9
+      "暴雨": 12
     },
     "peak": {
-      "province": "安徽",
+      "province": "江苏",
       "kind": "暴雨",
       "level": "blue",
-      "title": "安徽省淮北市濉溪县气象台发布暴雨蓝色预警信号",
-      "url": "http://www.nmc.cn/publish/alarm/34062141600000_20261205141902.html",
-      "issuedAt": "2026/12/05 14:19"
+      "title": "江苏省淮安市气象台发布暴雨蓝色预警信号",
+      "url": "http://www.nmc.cn/publish/alarm/32080041600000_20261205150227.html",
+      "issuedAt": "2026/12/05 15:02"
     },
     "provinces": [
+      {
+        "province": "江苏",
+        "maxLevel": "blue",
+        "floodLevel": "blue",
+        "kinds": {
+          "暴雨": "blue"
+        },
+        "count": 6,
+        "top": {
+          "kind": "暴雨",
+          "level": "blue",
+          "title": "江苏省淮安市气象台发布暴雨蓝色预警信号",
+          "url": "http://www.nmc.cn/publish/alarm/32080041600000_20261205150227.html",
+          "issuedAt": "2026/12/05 15:02"
+        },
+        "lat": 33,
+        "lng": 119.5
+      },
       {
         "province": "安徽",
         "maxLevel": "blue",
@@ -61,24 +79,6 @@
         },
         "lat": 31.9,
         "lng": 117.2
-      },
-      {
-        "province": "江苏",
-        "maxLevel": "blue",
-        "floodLevel": "blue",
-        "kinds": {
-          "暴雨": "blue"
-        },
-        "count": 3,
-        "top": {
-          "kind": "暴雨",
-          "level": "blue",
-          "title": "江苏省宿迁市气象台发布暴雨蓝色预警信号",
-          "url": "http://www.nmc.cn/publish/alarm/32130041600000_20261205123410.html",
-          "issuedAt": "2026/12/05 12:34"
-        },
-        "lat": 33,
-        "lng": 119.5
       },
       {
         "province": "山东",
