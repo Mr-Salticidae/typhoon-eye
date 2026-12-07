@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 05:30",
+  "updatedAt": "2026-12-08 06:00",
   "source": "中央气象台 / 浙江台风路径系统 / 日本气象厅（JMA）多源交叉校验",
   "sourceUrl": "http://typhoon.nmc.cn/web.html",
   "sources": [
@@ -31,17 +31,17 @@
     "label": "中央气象台预警发布平台",
     "url": "http://www.nmc.cn/publish/alarm.html",
     "partial": null,
-    "total": 6,
+    "total": 10,
     "counts": {
-      "暴雨": 6
+      "暴雨": 10
     },
     "peak": {
       "province": "浙江",
       "kind": "暴雨",
       "level": "yellow",
-      "title": "浙江省丽水市景宁县气象台发布暴雨黄色预警信号",
-      "url": "http://www.nmc.cn/publish/alarm/33112741600000_20261208043535.html",
-      "issuedAt": "2026/12/08 04:34"
+      "title": "浙江省温州市永嘉县气象台发布暴雨黄色预警信号",
+      "url": "http://www.nmc.cn/publish/alarm/33032441600000_20261208055714.html",
+      "issuedAt": "2026/12/08 05:56"
     },
     "provinces": [
       {
@@ -51,16 +51,34 @@
         "kinds": {
           "暴雨": "yellow"
         },
+        "count": 5,
+        "top": {
+          "kind": "暴雨",
+          "level": "yellow",
+          "title": "浙江省温州市永嘉县气象台发布暴雨黄色预警信号",
+          "url": "http://www.nmc.cn/publish/alarm/33032441600000_20261208055714.html",
+          "issuedAt": "2026/12/08 05:56"
+        },
+        "lat": 29.2,
+        "lng": 120.2
+      },
+      {
+        "province": "福建",
+        "maxLevel": "yellow",
+        "floodLevel": "yellow",
+        "kinds": {
+          "暴雨": "yellow"
+        },
         "count": 2,
         "top": {
           "kind": "暴雨",
           "level": "yellow",
-          "title": "浙江省丽水市景宁县气象台发布暴雨黄色预警信号",
-          "url": "http://www.nmc.cn/publish/alarm/33112741600000_20261208043535.html",
-          "issuedAt": "2026/12/08 04:34"
+          "title": "福建省宁德市寿宁县气象台发布暴雨黄色预警信号",
+          "url": "http://www.nmc.cn/publish/alarm/35092441600000_20261208053900.html",
+          "issuedAt": "2026/12/08 05:39"
         },
-        "lat": 29.2,
-        "lng": 120.2
+        "lat": 26.1,
+        "lng": 118.3
       },
       {
         "province": "安徽",
@@ -79,24 +97,6 @@
         },
         "lat": 31.9,
         "lng": 117.2
-      },
-      {
-        "province": "福建",
-        "maxLevel": "blue",
-        "floodLevel": "blue",
-        "kinds": {
-          "暴雨": "blue"
-        },
-        "count": 1,
-        "top": {
-          "kind": "暴雨",
-          "level": "blue",
-          "title": "福建省南平市建瓯市气象台发布暴雨蓝色预警信号",
-          "url": "http://www.nmc.cn/publish/alarm/35078341600000_20261208045300.html",
-          "issuedAt": "2026/12/08 04:53"
-        },
-        "lat": 26.1,
-        "lng": 118.3
       }
     ]
   },
