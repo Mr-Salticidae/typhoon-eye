@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 04:00",
+  "updatedAt": "2026-12-08 04:30",
   "source": "中央气象台 / 浙江台风路径系统 / 日本气象厅（JMA）多源交叉校验",
   "sourceUrl": "http://typhoon.nmc.cn/web.html",
   "sources": [
@@ -31,19 +31,37 @@
     "label": "中央气象台预警发布平台",
     "url": "http://www.nmc.cn/publish/alarm.html",
     "partial": null,
-    "total": 3,
+    "total": 4,
     "counts": {
-      "暴雨": 3
+      "暴雨": 4
     },
     "peak": {
-      "province": "安徽",
+      "province": "浙江",
       "kind": "暴雨",
-      "level": "blue",
-      "title": "安徽省铜陵市气象台发布暴雨蓝色预警信号",
-      "url": "http://www.nmc.cn/publish/alarm/34070041600000_20261208033330.html",
-      "issuedAt": "2026/12/08 03:33"
+      "level": "yellow",
+      "title": "浙江省丽水市庆元县气象台发布暴雨黄色预警信号",
+      "url": "http://www.nmc.cn/publish/alarm/33112641600000_20261208041202.html",
+      "issuedAt": "2026/12/08 04:10"
     },
     "provinces": [
+      {
+        "province": "浙江",
+        "maxLevel": "yellow",
+        "floodLevel": "yellow",
+        "kinds": {
+          "暴雨": "yellow"
+        },
+        "count": 1,
+        "top": {
+          "kind": "暴雨",
+          "level": "yellow",
+          "title": "浙江省丽水市庆元县气象台发布暴雨黄色预警信号",
+          "url": "http://www.nmc.cn/publish/alarm/33112641600000_20261208041202.html",
+          "issuedAt": "2026/12/08 04:10"
+        },
+        "lat": 29.2,
+        "lng": 120.2
+      },
       {
         "province": "安徽",
         "maxLevel": "blue",
