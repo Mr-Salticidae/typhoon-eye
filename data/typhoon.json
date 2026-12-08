@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 13:15",
+  "updatedAt": "2026-12-08 13:45",
   "source": "中央气象台 / 浙江台风路径系统 / 日本气象厅（JMA）多源交叉校验",
   "sourceUrl": "http://typhoon.nmc.cn/web.html",
   "sources": [
@@ -31,9 +31,9 @@
     "label": "中央气象台预警发布平台",
     "url": "http://www.nmc.cn/publish/alarm.html",
     "partial": null,
-    "total": 14,
+    "total": 17,
     "counts": {
-      "暴雨": 14
+      "暴雨": 17
     },
     "peak": {
       "province": "广东",
@@ -51,7 +51,7 @@
         "kinds": {
           "暴雨": "red"
         },
-        "count": 7,
+        "count": 8,
         "top": {
           "kind": "暴雨",
           "level": "red",
@@ -61,6 +61,24 @@
         },
         "lat": 23.4,
         "lng": 113.4
+      },
+      {
+        "province": "福建",
+        "maxLevel": "yellow",
+        "floodLevel": "yellow",
+        "kinds": {
+          "暴雨": "yellow"
+        },
+        "count": 4,
+        "top": {
+          "kind": "暴雨",
+          "level": "yellow",
+          "title": "福建省南平市建阳区气象台发布暴雨黄色预警信号",
+          "url": "http://www.nmc.cn/publish/alarm/35070341600000_20261208133500.html",
+          "issuedAt": "2026/12/08 13:35"
+        },
+        "lat": 26.1,
+        "lng": 118.3
       },
       {
         "province": "浙江",
@@ -97,24 +115,6 @@
         },
         "lat": 27.6,
         "lng": 115.7
-      },
-      {
-        "province": "福建",
-        "maxLevel": "blue",
-        "floodLevel": "blue",
-        "kinds": {
-          "暴雨": "blue"
-        },
-        "count": 2,
-        "top": {
-          "kind": "暴雨",
-          "level": "blue",
-          "title": "福建省南平市邵武市气象台发布暴雨蓝色预警信号",
-          "url": "http://www.nmc.cn/publish/alarm/35078141600000_20261208115100.html",
-          "issuedAt": "2026/12/08 11:51"
-        },
-        "lat": 26.1,
-        "lng": 118.3
       }
     ]
   },
