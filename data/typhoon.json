@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 02:30",
+  "updatedAt": "2026-12-11 03:00",
   "source": "中央气象台 / 浙江台风路径系统 / 日本气象厅（JMA）多源交叉校验",
   "sourceUrl": "http://typhoon.nmc.cn/web.html",
   "sources": [
@@ -31,19 +31,55 @@
     "label": "中央气象台预警发布平台",
     "url": "http://www.nmc.cn/publish/alarm.html",
     "partial": null,
-    "total": 5,
+    "total": 7,
     "counts": {
-      "暴雨": 5
+      "暴雨": 7
     },
     "peak": {
-      "province": "海南",
+      "province": "广东",
       "kind": "暴雨",
       "level": "orange",
-      "title": "海南省文昌市气象台发布暴雨橙色预警信号",
-      "url": "http://www.nmc.cn/publish/alarm/46900541600000_20261211001139.html",
-      "issuedAt": "2026/12/11 00:11"
+      "title": "广东省茂名市化州市气象台发布暴雨橙色预警信号",
+      "url": "http://www.nmc.cn/publish/alarm/44098241600000_20261211024311.html",
+      "issuedAt": "2026/12/11 02:42"
     },
     "provinces": [
+      {
+        "province": "广东",
+        "maxLevel": "orange",
+        "floodLevel": "orange",
+        "kinds": {
+          "暴雨": "orange"
+        },
+        "count": 5,
+        "top": {
+          "kind": "暴雨",
+          "level": "orange",
+          "title": "广东省茂名市化州市气象台发布暴雨橙色预警信号",
+          "url": "http://www.nmc.cn/publish/alarm/44098241600000_20261211024311.html",
+          "issuedAt": "2026/12/11 02:42"
+        },
+        "lat": 23.4,
+        "lng": 113.4
+      },
+      {
+        "province": "广西",
+        "maxLevel": "orange",
+        "floodLevel": "orange",
+        "kinds": {
+          "暴雨": "orange"
+        },
+        "count": 1,
+        "top": {
+          "kind": "暴雨",
+          "level": "orange",
+          "title": "广西壮族自治区玉林市陆川县气象台发布暴雨橙色预警信号",
+          "url": "http://www.nmc.cn/publish/alarm/45092241600000_20261211023018.html",
+          "issuedAt": "2026/12/11 02:26"
+        },
+        "lat": 23.8,
+        "lng": 108.8
+      },
       {
         "province": "海南",
         "maxLevel": "orange",
@@ -61,24 +97,6 @@
         },
         "lat": 19.2,
         "lng": 109.7
-      },
-      {
-        "province": "广东",
-        "maxLevel": "yellow",
-        "floodLevel": "yellow",
-        "kinds": {
-          "暴雨": "yellow"
-        },
-        "count": 4,
-        "top": {
-          "kind": "暴雨",
-          "level": "yellow",
-          "title": "广东省阳江市阳春市气象台发布暴雨黄色预警信号",
-          "url": "http://www.nmc.cn/publish/alarm/44178141600000_20261211013347.html",
-          "issuedAt": "2026/12/11 01:32"
-        },
-        "lat": 23.4,
-        "lng": 113.4
       }
     ]
   },
