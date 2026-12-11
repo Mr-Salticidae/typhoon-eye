@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 21:45",
+  "updatedAt": "2026-12-11 22:15",
   "source": "中央气象台 / 浙江台风路径系统 / 日本气象厅（JMA）多源交叉校验",
   "sourceUrl": "http://typhoon.nmc.cn/web.html",
   "sources": [
@@ -31,9 +31,9 @@
     "label": "中央气象台预警发布平台",
     "url": "http://www.nmc.cn/publish/alarm.html",
     "partial": null,
-    "total": 7,
+    "total": 6,
     "counts": {
-      "暴雨": 7
+      "暴雨": 6
     },
     "peak": {
       "province": "广东",
@@ -64,39 +64,21 @@
       },
       {
         "province": "海南",
-        "maxLevel": "orange",
-        "floodLevel": "orange",
+        "maxLevel": "red",
+        "floodLevel": "red",
         "kinds": {
-          "暴雨": "orange"
+          "暴雨": "red"
         },
         "count": 2,
         "top": {
           "kind": "暴雨",
-          "level": "orange",
-          "title": "海南省琼海市气象台发布暴雨橙色预警信号",
-          "url": "http://www.nmc.cn/publish/alarm/46900241600000_20261211205705.html",
-          "issuedAt": "2026/12/11 20:57"
+          "level": "red",
+          "title": "海南省琼海市气象台发布暴雨红色预警信号",
+          "url": "http://www.nmc.cn/publish/alarm/46900241600000_20261211215217.html",
+          "issuedAt": "2026/12/11 21:52"
         },
         "lat": 19.2,
         "lng": 109.7
-      },
-      {
-        "province": "广西",
-        "maxLevel": "yellow",
-        "floodLevel": "yellow",
-        "kinds": {
-          "暴雨": "yellow"
-        },
-        "count": 1,
-        "top": {
-          "kind": "暴雨",
-          "level": "yellow",
-          "title": "广西壮族自治区梧州市岑溪市气象台发布暴雨黄色预警信号",
-          "url": "http://www.nmc.cn/publish/alarm/45048141600000_20261211155137.html",
-          "issuedAt": "2026/12/11 15:46"
-        },
-        "lat": 23.8,
-        "lng": 108.8
       }
     ]
   },
