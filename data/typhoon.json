@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15 11:15",
+  "updatedAt": "2026-12-15 11:45",
   "source": "中央气象台 / 浙江台风路径系统 / 日本气象厅（JMA）多源交叉校验",
   "sourceUrl": "http://typhoon.nmc.cn/web.html",
   "sources": [
@@ -31,10 +31,10 @@
     "label": "中央气象台预警发布平台",
     "url": "http://www.nmc.cn/publish/alarm.html",
     "partial": null,
-    "total": 3,
+    "total": 4,
     "counts": {
       "暴雨": 1,
-      "地质灾害": 2
+      "地质灾害": 3
     },
     "peak": {
       "province": "云南",
@@ -63,6 +63,24 @@
         },
         "lat": 25,
         "lng": 101.5
+      },
+      {
+        "province": "湖北",
+        "maxLevel": "blue",
+        "floodLevel": "blue",
+        "kinds": {
+          "地质灾害": "blue"
+        },
+        "count": 1,
+        "top": {
+          "kind": "地质灾害",
+          "level": "blue",
+          "title": "湖北省襄阳市老河口市自然资源和规划局、老河口市气象台发布地质灾害蓝色预警信号",
+          "url": "http://www.nmc.cn/publish/alarm/42068241600000_20261215111418.html",
+          "issuedAt": "2026/12/15 11:14"
+        },
+        "lat": 31,
+        "lng": 112.3
       }
     ]
   },
