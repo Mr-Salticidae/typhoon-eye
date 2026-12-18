@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18 12:45",
+  "updatedAt": "2026-12-18 13:15",
   "source": "中央气象台 / 浙江台风路径系统 / 日本气象厅（JMA）多源交叉校验",
   "sourceUrl": "http://typhoon.nmc.cn/web.html",
   "sources": [
@@ -31,20 +31,39 @@
     "label": "中央气象台预警发布平台",
     "url": "http://www.nmc.cn/publish/alarm.html",
     "partial": null,
-    "total": 24,
+    "total": 26,
     "counts": {
-      "暴雨": 22,
-      "地质灾害": 2
+      "暴雨": 23,
+      "地质灾害": 3
     },
     "peak": {
-      "province": "福建",
-      "kind": "暴雨",
+      "province": "江西",
+      "kind": "地质灾害",
       "level": "yellow",
-      "title": "福建省龙岩市永定区气象台发布暴雨黄色预警信号",
-      "url": "http://www.nmc.cn/publish/alarm/35080341600000_20261218104300.html",
-      "issuedAt": "2026/12/18 10:43"
+      "title": "江西省吉安市遂川县自然资源局发布地质灾害黄色预警信号",
+      "url": "http://www.nmc.cn/publish/alarm/36082733400000_20261218123812.html",
+      "issuedAt": "2026/12/18 12:34"
     },
     "provinces": [
+      {
+        "province": "江西",
+        "maxLevel": "yellow",
+        "floodLevel": "yellow",
+        "kinds": {
+          "暴雨": "blue",
+          "地质灾害": "yellow"
+        },
+        "count": 8,
+        "top": {
+          "kind": "地质灾害",
+          "level": "yellow",
+          "title": "江西省吉安市遂川县自然资源局发布地质灾害黄色预警信号",
+          "url": "http://www.nmc.cn/publish/alarm/36082733400000_20261218123812.html",
+          "issuedAt": "2026/12/18 12:34"
+        },
+        "lat": 27.6,
+        "lng": 115.7
+      },
       {
         "province": "福建",
         "maxLevel": "yellow",
@@ -70,35 +89,16 @@
         "kinds": {
           "暴雨": "blue"
         },
-        "count": 14,
+        "count": 15,
         "top": {
           "kind": "暴雨",
           "level": "blue",
-          "title": "浙江省绍兴市新昌县气象台发布暴雨蓝色预警信号",
-          "url": "http://www.nmc.cn/publish/alarm/33062441600000_20261218123711.html",
-          "issuedAt": "2026/12/18 12:40"
+          "title": "浙江省绍兴市越城区气象台发布暴雨蓝色预警信号",
+          "url": "http://www.nmc.cn/publish/alarm/33060241600000_20261218125325.html",
+          "issuedAt": "2026/12/18 12:58"
         },
         "lat": 29.2,
         "lng": 120.2
-      },
-      {
-        "province": "江西",
-        "maxLevel": "blue",
-        "floodLevel": "blue",
-        "kinds": {
-          "暴雨": "blue",
-          "地质灾害": "blue"
-        },
-        "count": 7,
-        "top": {
-          "kind": "暴雨",
-          "level": "blue",
-          "title": "江西省抚州市资溪县气象台发布暴雨蓝色预警信号",
-          "url": "http://www.nmc.cn/publish/alarm/36102841600000_20261218111434.html",
-          "issuedAt": "2026/12/18 11:12"
-        },
-        "lat": 27.6,
-        "lng": 115.7
       },
       {
         "province": "云南",
