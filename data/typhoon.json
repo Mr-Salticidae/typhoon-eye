@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 04:36",
+  "updatedAt": "2026-12-20 05:01",
   "source": "中央气象台 / 浙江台风路径系统 / 日本气象厅（JMA）多源交叉校验",
   "sourceUrl": "http://typhoon.nmc.cn/web.html",
   "sources": [
@@ -31,19 +31,37 @@
     "label": "中央气象台预警发布平台",
     "url": "http://www.nmc.cn/publish/alarm.html",
     "partial": null,
-    "total": 1,
+    "total": 2,
     "counts": {
-      "地质灾害": 1
+      "地质灾害": 2
     },
     "peak": {
-      "province": "云南",
+      "province": "湖北",
       "kind": "地质灾害",
-      "level": "blue",
-      "title": "云南省昭通市威信县气象台发布地质灾害蓝色预警信号",
-      "url": "http://www.nmc.cn/publish/alarm/53062941600000_20261219173636.html",
-      "issuedAt": "2026/12/19 17:34"
+      "level": "yellow",
+      "title": "湖北省恩施土家族苗族自治州巴东县自然资源和规划局、巴东县气象台发布地质灾害黄色预警信号",
+      "url": "http://www.nmc.cn/publish/alarm/42282341600000_20261220045544.html",
+      "issuedAt": "2026/12/20 04:55"
     },
     "provinces": [
+      {
+        "province": "湖北",
+        "maxLevel": "yellow",
+        "floodLevel": "yellow",
+        "kinds": {
+          "地质灾害": "yellow"
+        },
+        "count": 1,
+        "top": {
+          "kind": "地质灾害",
+          "level": "yellow",
+          "title": "湖北省恩施土家族苗族自治州巴东县自然资源和规划局、巴东县气象台发布地质灾害黄色预警信号",
+          "url": "http://www.nmc.cn/publish/alarm/42282341600000_20261220045544.html",
+          "issuedAt": "2026/12/20 04:55"
+        },
+        "lat": 31,
+        "lng": 112.3
+      },
       {
         "province": "云南",
         "maxLevel": "blue",
